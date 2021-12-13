@@ -11,6 +11,6 @@ Generally, there are three different scripts for each functionality (movement, c
 * [Movement](https://github.com/TamuAlex/RC_TankBot/wiki/Movement-Script)
 * [Claw Servos](https://github.com/TamuAlex/RC_TankBot/wiki/Claw-Servos-Script)
 * [Camera Servos](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Servos-Script)
-* Camera Scripts
+* [Camera Scripts](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script)
 ## Networking Connections
 ## Unity Project
