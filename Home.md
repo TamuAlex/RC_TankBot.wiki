@@ -11,15 +11,16 @@ Generally, there are three different scripts for each functionality (movement, c
 * [Movement](https://github.com/TamuAlex/RC_TankBot/wiki/Movement-Script)
 * [Claw Servos](https://github.com/TamuAlex/RC_TankBot/wiki/Claw-Servos-Script)
 * [Camera Servos](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Servos-Script)
-* [Camera Scripts](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script)
+* [Camera Stream](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script)
 ## Networking Connections
-The robot is connected to the Unity project via a AMQP queue, hosted in [CloudAMQP](https://www.cloudamqp.com/).
+The robot is connected to the network via WebSockets
+It is connected to a server (Here is one [example](https://github.com/TamuAlex/RC_TankBot/blob/main/ServerMensaje.py) of how a server can be)
 
-There are three diferent queues, one for each script (movement, clay servos, and camera servos). The scripts subscribe to each different queue, and start listening to them, while the Unity project publish different messages depending on the user input.
+It would be better explained in the [Camera Stream](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script) section
 
  
 ## Unity Project
-The Unity project can be found in the following link:
+A Unity project example can be found in the following link  (I works with AMQP, but the logic of the programming is the same)
 
 [Unity Project](https://tuas365-my.sharepoint.com/:u:/g/personal/alejandro_ortegamartinez_edu_turkuamk_fi/EV5GIJV7zztJlzsSsNKfIsEBEG40_-QvP37fTVBgqF3KPA?e=YVPkDS)
 
