@@ -25,6 +25,14 @@ It uses the Motors script to communicate with the pins, so, in the case the pins
 
 
 ## MovementScript
-This Script instantiate a "movement" object from the movement class in the movement script, and implements the communication with the AMQP queue. For further information on how this communication works, see .....
+This Script instantiate a "movement" object from the movement class in the movement script, and implements the communication with the WebSocket.
 
 This scripts receives a message with the name of the function the movement object has to execute, and use the attr command to execute it.
+
+### Types of messages accepted
+This scripts accepts messages starting with an m, and then, between quotes, the movement we want to perform:
+* **m'forward' ->** Makes the robot move forward
+* **m'back' ->** Makes the robot move backwards
+* **m'left' ->** Makes the robot turn left
+* **m'right' ->** Makes the robot turn right
+* **m'stop' ->** Makes the robot stop
