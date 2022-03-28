@@ -16,7 +16,7 @@ Generally, there are three different scripts for each functionality (movement, c
 The robot is connected to the network via WebSockets
 It is connected to a server (Here is one [example](https://github.com/TamuAlex/RC_TankBot/blob/main/ServerMensaje.py) of how a server can be)
 
-It would be better explained in the [Camera Stream](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script) section
+It will be better explained in the [Camera Stream](https://github.com/TamuAlex/RC_TankBot/wiki/Camera-Script) section
 
  
 ## Unity Project
