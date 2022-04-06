@@ -23,7 +23,7 @@ It uses the servoCameraDeclaration script to communicate with the pins, so, in t
 
 
 ## servoCameraScript
-This Script instantiate a "ServoCamera" object from the movement class in the movement script, and implements the communication with the WebSocket.
+This Script instantiate a "ServoCamera" object from the servoCamera class in the movement script, and implements the communication with the WebSocket.
 
 This scripts receives a message with the name of the function the movement object has to execute, and use the attr command to execute it.
 
